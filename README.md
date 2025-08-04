@@ -1,2 +1,2 @@
 # hello-world
-its my first repo in github
+this is my aws project
